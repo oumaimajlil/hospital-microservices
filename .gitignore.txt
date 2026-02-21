@@ -1,0 +1,12 @@
+# Maven
+target/
+
+# IntelliJ / Eclipse
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+
+# OS
+.DS_Store
